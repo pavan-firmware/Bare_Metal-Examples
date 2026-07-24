@@ -197,7 +197,7 @@ Embedded Firmware Developer (Fresher)
 
 GitHub: https://github.com/pavan-firmware
 
-LinkedIn: https://www.linkedin.com/in/pavan-firmware
+LinkedIn: https://www.linkedin.com/in/pavan-embedded
 
 ---
 
